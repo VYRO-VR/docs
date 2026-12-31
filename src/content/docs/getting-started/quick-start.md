@@ -9,7 +9,7 @@ If you've never used SlimeVR before, it's worth skimming [How the Trackers Work]
 
 ## 1. Charge the trackers
 
-Drop each tracker into the included **charging dock** with the USB-C port facing down, then plug the dock into a **USB port on your PC** (or a powered hub). A wall charger is faster, but cheap ones have damaged trackers, so stick with the PC port — see [Charging](/charging-and-battery/charging/). (Lite Edition kits have no dock — charge each tracker with a USB-C cable instead.)
+Charge each tracker with the USB-C cable from a **USB port on your PC**. If you have a charging dock, seat the trackers in it, USB-C port facing down. Cheap wall chargers have damaged trackers — see [Charging](/charging-and-battery/charging/).
 
 Trackers usually arrive near fully charged, but a button can get pressed in transit, so let them all reach full once before you start. See [Charging](/charging-and-battery/charging/) for details.
 
@@ -21,10 +21,10 @@ After install, launch it. You'll see the SlimeVR window with a list of trackers 
 
 ## 3. Plug in the receiver
 
-Take the **USB receiver** and the **USB extension cable** from your kit. Plug the receiver into the extension cable, then the extension into your PC. Receivers vary by batch (some are USB-A, the newer VYRO VR Receiver is USB-C) — see [Installing the Receiver](/receiver/installing/) if yours doesn't look like the pictures.
+Take the USB receiver from your kit. Plug it into a USB extension cable, then the extension into your PC. Receivers vary (some are USB-A, the VYRO VR Receiver is USB-C) — see [Installing the Receiver](/receiver/installing/) if yours doesn't look like the pictures.
 
 :::caution[Always use the extension cable]
-**Do not plug the receiver directly into your PC.** The receiver is small and its USB connector is fragile — repeatedly plugging it directly into a PC port (especially the back of a tower) puts mechanical stress on the connector and can break it. The included USB extension cable both protects the receiver and dramatically improves wireless range.
+**Do not plug the receiver directly into your PC.** The receiver is small and its USB connector is fragile — repeatedly plugging it directly into a PC port (especially the back of a tower) puts mechanical stress on the connector and can break it. A USB extension cable both protects the receiver and dramatically improves wireless range.
 :::
 
 Mount or rest the receiver as high as you can in your playspace, ideally above head height with a clear line of sight to where you'll be tracking. More: [Receiver Placement](/receiver/range-and-placement/).
@@ -37,7 +37,7 @@ If a tracker doesn't show up after 10 seconds, see [Pairing](/trackers/pairing/)
 
 ## 5. Strap up
 
-Assemble each strap — see [Basic Straps & Trays](/straps/basic-straps/) (or [Comfort / Premium Straps](/straps/comfort-strap/) for Premium sets) — and slide each tracker into its tray, USB port down. Mount them in roughly the right places — the exact positions are shown in [Wearing Trackers](/straps/wearing-trackers/) — and tighten the straps until they're snug but not painful. The placement stickers in the box help you keep track of which tracker goes where.
+Assemble each strap — see [Basic Straps & Trays](/straps/basic-straps/) (or [Comfort / Premium Straps](/straps/comfort-strap/) if you added them) — and slide each tracker into its tray, USB port down. Mount them in roughly the right places — the exact positions are shown in [Wearing Trackers](/straps/wearing-trackers/) — and tighten the straps until they're snug but not painful.
 
 Don't worry about precision yet. The server's mounting calibration will figure out orientation in a few seconds.
 
