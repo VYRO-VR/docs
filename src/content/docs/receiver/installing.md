@@ -6,7 +6,7 @@ description: Identify your USB receiver, plug it in, and confirm it's recognized
 The receiver is the small USB device that talks to your trackers. It's the only piece of hardware besides the trackers that has to be connected to your PC.
 
 :::caution[Always use the extension cable]
-**Do not plug the receiver directly into your PC.** The receiver is small and its USB connector is fragile — repeatedly plugging it straight into a PC port (especially the back of a tower) can damage the connector. The included USB extension cable protects the receiver **and** dramatically improves wireless range. Use it every time.
+**Do not plug the receiver directly into your PC.** The receiver is small and its USB connector is fragile — repeatedly plugging it straight into a PC port (especially the back of a tower) can damage the connector. A USB extension cable protects the receiver **and** dramatically improves wireless range. Use it every time.
 :::
 
 ## Which receiver do you have?
@@ -16,7 +16,7 @@ VYRO VR has shipped three receiver designs. They all run the same SlimeVR nRF re
 | Receiver | How to spot it | Connector | Pairing |
 |---|---|---|---|
 | **HolyIOT** | Bare-board dongle with an external screw-on (SMA) antenna | USB-A male | Serial command (`pair`) |
-| **Styria** | Sturdier cased dongle; standard in current standard sets and upgrade kits | USB-A male | Serial command (`pair`) |
+| **Styria** | Sturdier cased dongle; shipped with many earlier sets | USB-A male | Serial command (`pair`) |
 | **VYRO VR Receiver** | Printed case, no external antenna, a small button on the case. Amplified (RFX2401C front-end) with a PCB trace antenna | USB-C female (ships with a USB-A to USB-C cable) | Press the case button |
 
 | HolyIOT | Styria | VYRO VR Receiver |

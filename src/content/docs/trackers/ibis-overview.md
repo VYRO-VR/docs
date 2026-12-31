@@ -14,11 +14,13 @@ The IBIS tracker (currently shipping as **Ibis 2.0**, 2026 revision with a physi
 | Weight | ~11 g |
 | Height | < 8 mm |
 | Battery | 120 mAh lithium-polymer (401230 cell) |
-| Battery life | 30–50 hours with constant movement; 50+ typical for social play; up to ~70 hours possible |
-| IMU | ST LSM6DSV |
+| Battery life | Around 50 hours typical; up to ~70 hours |
+| IMU | ICM-45686 (R6) or LSM6DSV (R5) |
+| Magnetometer | QMC6309H |
+| Case | 3D printed: carbon-fibre-filled filament (R6) or ABS (R5) |
 | Microcontroller | Nordic nRF52833 |
 | Wireless | 2.4 GHz nRF ("Smol Slime" protocol) via the included USB receiver; range roughly 10 m / your playspace |
-| Charging | USB-C, 5 V; via the 10-port charging dock or any USB-C cable |
+| Charging | USB-C, 5 V, around 80 minutes; charging dock optional |
 | Auto-sleep | After ~15 minutes without movement |
 | Drift / reset interval | Around an hour when walking and socialising; every ~10 minutes when dancing hard |
 | Firmware | SlimeVR nRF tracker firmware (open source) |

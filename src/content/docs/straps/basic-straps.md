@@ -3,9 +3,9 @@ title: Basic Straps & Trays
 description: Assemble the silicone-backed straps, mounting trays, and quick-release hooks that ship with every standard IBIS set.
 ---
 
-Every standard IBIS set (and the Lite Edition, the Foot Tracker Upgrade Kit, and the basic-strap Arm kit) ships with **basic straps**: silicone-backed hook-and-loop straps, a plastic **mounting tray** per tracker, and a **quick-release hook** per strap. This page is how to put them together.
+Every IBIS set and the Foot Tracker Upgrade Kit ship with **basic straps**: silicone-backed hook-and-loop straps, a plastic **mounting tray** per tracker, and a **quick-release hook** per strap. This page is how to put them together.
 
-If you have a Premium set or bought a Comfort Strap Bundle, see [Comfort / Premium Straps](/straps/comfort-strap/) instead.
+If you added comfort straps, see [Comfort / Premium Straps](/straps/comfort-strap/) instead.
 
 ![An IBIS tracker seated in a mounting tray on an assembled basic strap, with the quick-release hook clipped](../../../assets/photos/basic-strap-tracker-front.webp)
 

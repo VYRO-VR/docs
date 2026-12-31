@@ -21,7 +21,7 @@ VYRO VR's own tracker lines (IBIS and Styria) are all nRF-based, so this site on
 
 ## How long does the battery last?
 
-Realistically **30–50 hours** per charge with constant movement, and it's possible to get over 70 hours in calmer sessions. The chest tracker drains a little faster because breathing keeps it moving. Trackers auto-sleep after about 15 minutes of inactivity, so a forgotten tracker won't drain overnight as long as nothing bumps it.
+Around **50 hours** of typical play, and up to 70 in calmer sessions. The chest tracker drains a little faster because breathing keeps it moving. Trackers auto-sleep after about 15 minutes of inactivity, so a forgotten tracker won't drain overnight as long as nothing bumps it.
 
 ## How accurate is the tracking?
 
@@ -58,11 +58,11 @@ Anything that accepts Vive-style trackers through SteamVR — VRChat, ChilloutVR
 
 ## Where can I get a replacement strap / dock / receiver?
 
-[vyrovr.com](https://vyrovr.com) sells basic strap packs, individual **VYRO VR R2** comfort straps (ankle, arm, thigh, hip harness), the **Chest Harness Lite**, replacement trays and hooks, the charging dock, spare 120 mAh batteries, and receivers. For warranty replacement of a defective part, reach out via [support](/support/).
+[vyrovr.com](https://vyrovr.com) sells basic strap packs, individual **VYRO VR R2** comfort straps (ankle, arm, thigh, hip harness), the **Chest Harness Lite**, replacement trays and hooks, the Shiba Dock, spare 120 mAh batteries, and receivers. For warranty replacement of a defective part, reach out via [support](/support/).
 
 ## Can I buy a single tracker as a spare?
 
-Yes — the **Single SlimeVR Compatible IBIS Tracker** at [vyrovr.com](https://vyrovr.com). It comes with two mounting trays, quick-release hooks, and one strap in the length you pick (foot, ankle/arm, thigh, hip/chest, or chest harness). It needs a receiver, so pair it to yours — see [Pairing](/trackers/pairing/) — and make sure its firmware version matches your receiver.
+Yes — the **IBIS Tracker** at [vyrovr.com](https://vyrovr.com), with the ICM-45686 IMU. Choose a matching strap or mount; basic straps come with a tray and hook. A USB-C cable and receiver are not included, so pair it to yours — see [Pairing](/trackers/pairing/) — and make sure its firmware version matches your receiver.
 
 ## Common problems
 

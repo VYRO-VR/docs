@@ -24,7 +24,7 @@ The standard mapping for an IBIS Full Body set:
 | Chest | Chest tracker (via chest harness) |
 | Left upper arm / Right upper arm | Upper-arm trackers (Full Body sets, or the arm kit) |
 
-Core (6) sets skip the foot and upper-arm slots; Advanced (8) sets skip the upper-arm slots. Every set has a chest tracker (except the Lite Edition, unless you added a harness).
+Core (6) sets skip the foot and upper-arm slots; Advanced (8) sets skip the upper-arm slots. Every set has a chest tracker; it needs a chest harness, sold separately.
 
 ## Confirming you got it right
 

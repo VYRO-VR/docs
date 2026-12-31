@@ -29,7 +29,7 @@ The small USB device that listens for tracker radio traffic and relays it to the
 
 ## IMU
 
-Inertial Measurement Unit — the motion sensor inside each tracker (IBIS uses the LSM6DSV). Measures rotation rate and acceleration.
+Inertial Measurement Unit — the motion sensor inside each tracker (IBIS R6 uses the ICM-45686, R5 the LSM6DSV). Measures rotation rate and acceleration.
 
 ## Mounting
 

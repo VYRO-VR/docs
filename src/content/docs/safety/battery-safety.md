@@ -8,7 +8,7 @@ IBIS trackers contain small lithium-polymer batteries. They are safe in normal u
 ## Do
 
 - **Charge at room temperature** (10°C – 30°C ideally; 0°C – 40°C acceptable)
-- **Charge from a PC USB port or a powered USB hub** via the included dock. It's slower than a wall charger, but well-regulated
+- **Charge from a PC USB port or a powered USB hub** via the charging cable or dock. It's slower than a wall charger, but well-regulated
 - **Charge somewhere visible** the first few times so you'd notice if something went wrong
 - **Store at 50-70% charge** if you won't use them for weeks
 - **Power off trackers before traveling** (hold the button until LED is fully off)

@@ -7,15 +7,14 @@ The **Foot Tracker Upgrade Kit** adds two trackers and two straps dedicated to f
 
 ## What's in the kit
 
-- 2 × IBIS 2.0 trackers
+- 2 × IBIS trackers, ICM-45686 or LSM6DSV
 - 2 × 30 cm basic silicone-backed straps with trays and hooks (see [Basic Straps & Trays](/straps/basic-straps/)) — these also work for arms
-- Optionally a **Styria receiver**, if you picked the "include receiver" variant
 
-The Foot Tracker Upgrade Kit ships with **basic straps only**; there is no comfort-strap variant, and Premium sets use basic foot straps too.
+The Foot Tracker Upgrade Kit ships with **basic straps**.
 
 ## Pair the new trackers
 
-Kits ordered **with** a receiver come pre-paired to it. Kits ordered **without** a receiver need to be paired to your existing one, on a **matching firmware version** — see [Pairing](/trackers/pairing/) and [Updating Firmware](/firmware/updating/).
+Pair the new trackers to your receiver, on a **matching firmware version** — see [Pairing](/trackers/pairing/) and [Updating Firmware](/firmware/updating/).
 
 ## Where they go
 

@@ -3,7 +3,7 @@ title: Short Battery Life
 description: A tracker is running flat way too quickly.
 ---
 
-IBIS trackers should run 30–50 hours per charge with constant movement, and 50+ is common for social play. If you're seeing 5-10 hours, something is off. Walk through this.
+IBIS trackers should run around 50 hours per charge in typical play, and up to 70. If you're seeing 5-10 hours, something is off. Walk through this.
 
 ## 1. Was it actually fully charged?
 

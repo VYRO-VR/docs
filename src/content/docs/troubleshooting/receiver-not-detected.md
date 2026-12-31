@@ -39,7 +39,7 @@ In a terminal, run `lsusb` (Linux) or **System Information → USB** (macOS) and
 
 ## 4. Try a different cable
 
-Bad USB cables are a leading cause of "device not detected." If you have a known-good USB-A extension cable lying around, try it. The included extension is usually fine, but it's worth ruling out.
+Bad USB cables are a leading cause of "device not detected." If you have a known-good USB-A extension cable lying around, try it. Your extension cable is usually fine, but it's worth ruling out.
 
 ## 5. Restart the SlimeVR Server
 

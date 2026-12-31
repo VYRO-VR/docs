@@ -7,15 +7,15 @@ The **Arm Tracker Upgrade Kit** adds two trackers and two arm straps for upper-a
 
 ## What's in the kit
 
-- 2 × IBIS 2.0 trackers
-- 2 × **VYRO VR comfort arm straps** (the default variant), or 2 × 30 cm basic straps with trays and hooks if you chose the **Basic Arm Strap** variant
-- Optionally a **Styria receiver**, if you picked the "include receiver" variant
+- 2 × IBIS trackers, ICM-45686 or LSM6DSV
+- 2 × **VYRO VR Arm Straps**
+- A basic receiver, pre-paired to the two trackers
 
-If you already have an IBIS receiver, buy the no-receiver variant. If you're adding IBIS arm trackers to a set of official SlimeVR Wi-Fi trackers, you need the variant with the receiver.
+To run them alongside your existing IBIS trackers on one receiver, pair them to it.
 
 ## Pair the new trackers
 
-Kits ordered **with** a receiver come pre-paired to that receiver. Kits ordered **without** a receiver need to be paired to your existing one, and the trackers must be on the **same firmware version** as that receiver — see [Pairing](/trackers/pairing/) and [Updating Firmware](/firmware/updating/).
+The trackers must be on the **same firmware version** as the receiver you pair them to — see [Pairing](/trackers/pairing/) and [Updating Firmware](/firmware/updating/).
 
 ## Where they go
 

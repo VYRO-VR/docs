@@ -10,20 +10,20 @@ The [VYRO VR Discord](https://discord.gg/vyrovr) is the best place for setup hel
 When asking for help, please share:
 
 0. If you have [Preflight](https://github.com/VYRO-VR/preflight/releases/latest) installed, the diagnostics report from its **Full Setup Guide → All Set → Export diagnostics** button
-1. Which kit you have (Core / Advanced / Full Body / Lite / Premium) and which receiver (HolyIOT, Styria, or VYRO VR Receiver)
+1. Which kit you have (Core / Advanced / Full Body) and which receiver (HolyIOT, Styria, or VYRO VR Receiver)
 2. What you're trying to do
 3. What you've already tried
 4. A short video or photo of the symptom if relevant
 
 ## Email
 
-- **Sales, orders, warranty, and everything else:** [sales@vyrovr.com](mailto:sales@vyrovr.com)
+- **Sales, orders, warranty, and everything else:** [support@vyrovr.com](mailto:support@vyrovr.com)
 
 Email is right for **order issues, warranty/RMA, and slow-burn questions where Discord isn't the right place.** For live troubleshooting, Discord is faster.
 
 ## Warranty / Returns
 
-See VYRO VR's [Refund Policy](https://vyrovr.com/policies/refund-policy) and [Terms of Service](https://vyrovr.com/policies/terms-of-service) for the formal version. In short: 30 days from delivery to request a return for unused items in original packaging; VYRO VR straps and harnesses carry a 1-year warranty. For a defective tracker, receiver, or dock — email **sales@vyrovr.com** with your order number and a description of the fault.
+VYRO VR's [Refund Policy](https://vyrovr.com/policies/refund-policy) has the terms for your region. In short: you have 14 days from delivery to request a change-of-mind return (opened premium straps are excluded, and restocking fees can apply), and trackers, receivers, docks, accessories and all straps are covered against faults for **2 years**. See also the [Terms of Service](https://vyrovr.com/policies/terms-of-service). For a fault, email **support@vyrovr.com** with your order number and a description.
 
 ## Where this documentation lives
 
@@ -31,7 +31,7 @@ The source for this site is on GitHub at [VYRO-VR/docs](https://github.com/VYRO-
 
 ### About this content
 
-These pages are **AI-generated** from publicly available SlimeVR documentation ([docs.slimevr.dev](https://docs.slimevr.dev)) and VYRO VR product information from [vyrovr.com](https://vyrovr.com), then reviewed and edited by the VYRO VR team. Some details may still be inaccurate or out of date. **If you spot a discrepancy, please open an issue or pull request** on the [repository](https://github.com/VYRO-VR/docs) — that's the fastest way to get it fixed for everyone.
+These pages are maintained by the VYRO VR team and draw on the [SlimeVR documentation](https://docs.slimevr.dev). Some details may be out of date. If you spot a mistake, please open an issue or pull request on the repository.
 
 ## Credits
 

@@ -1,21 +1,21 @@
 ---
 title: Chest Harness
-description: Mount the chest tracker with the harness that came with your set, the Chest Harness Lite, or the Premium harness.
+description: Mount the chest tracker with the Chest Harness Lite or an earlier kit harness.
 ---
 
-The chest tracker doesn't use a strap and tray. It clips onto a **mount** on a harness worn over the torso. Which harness you have depends on your kit:
+The chest tracker doesn't use a strap and tray. It mounts on a harness worn over the torso. Current IBIS sets don't include one: add the **Chest Harness Lite** to your order. Some earlier kits shipped with a harness.
 
-| Harness | Comes with | Notes |
+| Harness | Availability | Notes |
 |---|---|---|
-| **Standard chest harness** | Every standard IBIS set (Core / Advanced / Full Body) | Elastic harness with a tracker mount; a **spare mount** is in the box |
-| **Chest Harness Lite** | Sold separately; bundled free with standard sets during promotions | Neoprene, adjustable on both sides and at the shoulders, quick-release buckle, 25 mm polyester tracker mount |
-| **VYRO VR Chest Harness (Premium)** | Premium sets and Comfort Strap Bundles | As Lite, plus **back-mounting** support; fits up to 135 cm around the chest |
+| **Chest Harness Lite** | Sold separately | Neoprene, adjustable on both sides and shoulders, quick-release buckle, 25 mm polyester tracker mount, one size fits all |
+| **Standard chest harness** | Earlier kits | Elastic harness with a tracker mount |
+| **VYRO VR Chest Harness (Premium)** | Earlier kits | As Lite, plus **back-mounting** support |
 
 | Standard chest harness | Chest Harness Lite | Premium chest harness |
 |---|---|---|
 | ![Standard chest harness: black elastic straps with a GoPro-style tracker mount on the front plate](../../../assets/shop/chest-harness-standard.webp) | ![Chest Harness Lite: neoprene front panel with purple trim, adjustable shoulder straps and a side buckle](../../../assets/shop/chest-harness-lite.webp) | ![Premium chest harness with an IBIS tracker fitted in the front mount](../../../assets/shop/chest-harness-premium.webp) |
 
-The Lite Edition set has no harness; the Chest Harness Lite is the usual add-on.
+
 
 ## The tracker mount
 
@@ -42,4 +42,4 @@ A chest tracker dramatically improves leans, twists, and bending forward — the
 
 - Harnesses are **machine-washable on a cold cycle**; take the tracker and mount off first and air dry.
 - Wipe the tracker mount after sweaty sessions.
-- If the elastic stretches out over time, replacement harnesses and mounts are available on [vyrovr.com](https://vyrovr.com) — or reach out via [support](/support/) if it's within the 1-year strap warranty.
+- If the elastic stretches out over time, replacement harnesses and mounts are available on [vyrovr.com](https://vyrovr.com) — or reach out via [support](/support/) if it's within the 2-year strap warranty.
