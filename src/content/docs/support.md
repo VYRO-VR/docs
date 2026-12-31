@@ -31,7 +31,7 @@ The source for this site is on GitHub at [VYRO-VR/docs](https://github.com/VYRO-
 
 ### About this content
 
-These pages are **AI-generated** from publicly available SlimeVR documentation ([docs.slimevr.dev](https://docs.slimevr.dev)) and VYRO VR product information from [vyrovr.com](https://vyrovr.com), then reviewed and edited by the VYRO VR team. Some details may still be inaccurate or out of date. **If you spot a discrepancy, please open an issue or pull request** on the [repository](https://github.com/VYRO-VR/docs) — that's the fastest way to get it fixed for everyone.
+These pages are maintained by the VYRO VR team and draw on the [SlimeVR documentation](https://docs.slimevr.dev). Some details may be out of date. If you spot a mistake, please open an issue or pull request on the repository.
 
 ## Credits
 
